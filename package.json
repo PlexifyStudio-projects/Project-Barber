@@ -2,7 +2,7 @@
   "name": "barber",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://lj-nava.github.io/barber",
+  "homepage": "https://plexifystudio-projects.github.io/Project-Barber",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
